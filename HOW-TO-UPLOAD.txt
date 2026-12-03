@@ -1,0 +1,138 @@
+OPHAZADE WEBSITE — HOW TO GET IT ONLINE
+=======================================
+Everything is already built and inside this folder. You do NOT need to
+write, edit or generate any code. Two free accounts, about 10 minutes.
+
+You can do this on a phone or a computer. Easiest on a computer.
+
+------------------------------------------
+BEFORE YOU START — what you need
+------------------------------------------
+- This folder (unzipped, kept exactly as it is)
+- An email address you check
+- About 10 minutes
+
+------------------------------------------
+STEP 1 — GitHub: a free home for the files
+------------------------------------------
+1. Open https://github.com/signup
+2. Pick a username (ophazade is fine), verify your email
+3. Tap/click the "+" at the top right → "New repository"
+4. Repository name: ophazade
+5. Choose "Public"
+6. Tick "Add a README file" (this makes the next step easier)
+7. "Create repository"
+
+------------------------------------------
+STEP 2 — Upload the files (takes 2 minutes)
+------------------------------------------
+Phone:  tap "Add file" → "Upload files" → "choose your files"
+Computer: drag the files straight into the window
+
+Upload these, and keep the names exactly the same:
+  404.html
+  _redirects
+  about.html
+  blush-luxe-atelier.html
+  blush-luxe-ng.html
+  contact.html
+  index.html
+  maison-er.html
+  martha-sanctuary.html
+  script.js
+  style.css
+  velmara-home.html
+  velmara-sourcing.html
+  HOW-TO-UPLOAD.txt
+  the whole "images" folder (with all 8 hair photos inside)
+
+Important: the images folder must go in as a folder, not loose photos.
+If your phone will not upload a folder, do this instead:
+  open the images folder on GitHub first (Add file → Create new file,
+  type images/hair1.jpg, upload, repeat) — or just use a computer.
+
+Then scroll down → "Commit changes".
+
+------------------------------------------
+STEP 3 — Cloudflare Pages: makes it a real website (free)
+------------------------------------------
+1. Open https://dash.cloudflare.com/sign-up
+2. Left menu: "Workers & Pages" → "Create" → "Pages"
+3. "Connect to Git" → allow GitHub → choose the "ophazade" repository
+4. Build settings — leave them alone:
+     Framework preset:  None
+     Build command:     empty
+     Build output:      /
+5. "Save and Deploy"
+
+Wait about 1–2 minutes. You get a free address like:
+    https://ophazade.pages.dev
+
+That is your live website. It stays quiet until you share the link.
+
+------------------------------------------
+STEP 4 — Test the contact form
+------------------------------------------
+1. Open https://your-site.pages.dev/contact.html
+2. Fill it in, answer the little sum, press Send Message
+3. Check the inbox of the email you linked inside Formspree
+
+If the message arrives, the protection is working:
+  - your email address never appears on the website
+  - a hidden honeypot field catches bots
+  - the sum check stops automated scripts
+  - a 10-second pause between sends stops spam bursts
+
+------------------------------------------
+STEP 5 — Add your product photos
+------------------------------------------
+Each empty card on a boutique page shows a dashed box, e.g.
+"Drop image: abaya-01.jpg". That is the exact filename it wants.
+
+  a) On GitHub, open the "images" folder → "Add file" → "Upload files"
+  b) Upload your photo renamed to that exact name (abaya-01.jpg)
+  c) Commit. Cloudflare rebuilds in about a minute and the photo
+     appears in that card automatically. No code editing.
+
+Your 8 hair photos are already live on the Blush & Luxe NG page.
+
+------------------------------------------
+STEP 6 — Put the link on Instagram
+------------------------------------------
+Add https://ophazade.pages.dev to:
+  - your link-in-bio tool
+  - the Instagram "External link" field on @ophazade
+
+------------------------------------------
+CHECKING YOUR OWN HANDLES
+------------------------------------------
+These three Instagram handles are placeholders — if they are wrong,
+just tell someone and they will be swapped in one minute:
+  marthasanctuary   (Martha Sanctuary)
+  velmarahome       (Velmara Home)
+  velmarasourcing   (Velmara Sourcing)
+
+------------------------------------------
+CHANGING THINGS LATER
+------------------------------------------
+Change a file on GitHub → save → Cloudflare rebuilds by itself in
+about a minute. Nothing else to do, nothing to pay.
+
+------------------------------------------
+FILES IN THIS FOLDER
+------------------------------------------
+index.html              Homepage — black, gold and ivory
+about.html              The Ophazade story
+contact.html            Protected form + 3 WhatsApp buttons
+404.html                Friendly page for broken or old links
+_redirects              Sends old "locks" links to the new "luxe" pages
+blush-luxe-atelier.html UK Vietnamese hair (@toyaglobal)
+blush-luxe-ng.html      Nigeria wigs, frontals, bundles
+martha-sanctuary.html   Modest fashion, lace, accessories, home
+maison-er.html          Statement dresses
+velmara-home.html       Appliances
+velmara-sourcing.html   China pre-order sourcing
+style.css               All styling (one file for every page)
+script.js               Menu, animations, form protection
+images/                 Your 8 hair photos, plus room for more
+HOW-TO-UPLOAD.txt       This file

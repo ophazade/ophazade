@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Ophazade</title>
+<meta name="description" content="Contact Ophazade — general enquiries, orders and boutique collaborations.">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo">OPHAZADE</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">Our Story</a></li>
+    <li><a href="index.html#shops">Boutiques</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">☰</div>
+</nav>
+
+<section class="contact-section">
+  <h1>Get in Touch</h1>
+  <p class="contact-intro">Orders, enquiries, collaborations — send a message, or reach the right boutique directly on WhatsApp.</p>
+
+  <form class="contact-form" id="contactForm" action="https://formspree.io/f/mgakgqqq" method="POST" novalidate>
+
+    <!-- Honeypot: hidden from people, bots fill it in → message is silently dropped -->
+    <input type="text" name="_gotcha" id="hp-field" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <!-- Labels the email you receive -->
+    <input type="hidden" name="_subject" value="New message from the Ophazade website">
+
+    <div class="form-group">
+      <label for="cf-name">Your name</label>
+      <input type="text" id="cf-name" name="name" placeholder="Amara O." required autocomplete="name">
+    </div>
+
+    <div class="form-group">
+      <label for="cf-email">Your email</label>
+      <input type="email" id="cf-email" name="email" placeholder="you@email.com" required autocomplete="email">
+    </div>
+
+    <div class="form-group">
+      <label for="cf-boutique">Which boutique is this about?</label>
+      <select id="cf-boutique" name="boutique">
+        <option value="General Ophazade enquiry">General / not sure</option>
+        <option value="Blush Luxe Atelier (UK)">Blush Luxe Atelier (UK)</option>
+        <option value="Blush &amp; Luxe NG">Blush &amp; Luxe NG</option>
+        <option value="Martha Sanctuary">Martha Sanctuary</option>
+        <option value="E&R Global Maison_">E&amp;R Global Maison_</option>
+        <option value="Velmara Home">Velmara Home</option>
+        <option value="Velmara Sourcing">Velmara Sourcing</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="cf-subject">Subject</label>
+      <input type="text" id="cf-subject" name="subject" placeholder="Order question, price, collaboration…" required>
+    </div>
+
+    <div class="form-group">
+      <label for="cf-message">Message</label>
+      <textarea id="cf-message" name="message" placeholder="Tell us what you need." required></textarea>
+    </div>
+
+    <div class="math-check">
+      <label for="math-user">Human check — <span class="math-q"><span id="math-a">·</span> + <span id="math-b">·</span> =</span></label>
+      <input type="number" id="math-user" inputmode="numeric" placeholder="?" required>
+      <input type="hidden" id="math-answer">
+    </div>
+
+    <button type="submit" class="submit-btn">SEND MESSAGE</button>
+
+    <div id="formSuccess" class="form-success">✓ Message sent. We'll get back to you shortly.</div>
+    <div id="formError" class="form-error">✗ Couldn't send just now. Please try again or use WhatsApp below.</div>
+
+    <p class="form-note">Your email address is never shown on this website. Messages are delivered through a protected form endpoint, and duplicate submissions are rate-limited.</p>
+  </form>
+</section>
+
+<section class="wa-block">
+  <h2 style="font-family:'Playfair Display',serif; font-size:1.4rem; color:#d4af37; text-align:center; margin-bottom:1.6rem;">Or message a boutique directly</h2>
+  <div class="wa-grid">
+    <a href="https://wa.me/447460380985" class="whatsapp-btn gold" target="_blank" rel="noopener">
+      💬 Blush &amp; Luxe Atelier<small>@toyaglobal · +44 7460 380985</small>
+    </a>
+    <a href="https://wa.me/2348032294241" class="whatsapp-btn" target="_blank" rel="noopener">
+      💬 Martha Sanctuary<small>Mom · +234 803 229 4241</small>
+    </a>
+    <a href="https://wa.me/2348035495915" class="whatsapp-btn" target="_blank" rel="noopener">
+      💬 E&amp;R Global Maison_<small>Sis · +234 803 549 5915</small>
+    </a>
+  </div>
+  <p style="text-align:center; color:rgba(240,230,211,0.4); font-size:0.75rem; margin-top:1.4rem;">WhatsApp is monitored daily. For order questions, messaging the boutique directly is usually fastest.</p>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Ophazade. Divine Motion. Earthly Joy.</p>
+    <p class="footer-links"><a href="index.html">Home</a>·<a href="about.html">Our Story</a>·<a href="https://instagram.com/ophazade" target="_blank" rel="noopener">@ophazade</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
