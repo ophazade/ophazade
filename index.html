@@ -9,60 +9,39 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   
   <style>
-    /* Mobile Fixes for Ophazade */
+    /* ONLY mobile fixes — desktop stays exactly as your style.css intended */
     @media (max-width: 768px) {
-      /* Hero Section Fix (Prevents Overlap) */
-      .page-hero, .hero {
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        justify-content: center !important;
-        text-align: center !important;
-        padding: 40px 20px !important;
-        min-height: 80vh !important;
+      .page-hero {
+        padding: 60px 20px !important;
       }
-      .page-hero h1, .hero h1 {
-        font-size: 2.5rem !important;
-        margin-bottom: 10px !important;
-        line-height: 1.1 !important;
+      .page-hero h1 {
+        font-size: 2.2rem !important;
+        margin-bottom: 12px !important;
       }
-      .page-hero p, .hero p {
+      .page-hero .page-tag {
         font-size: 1rem !important;
-        line-height: 1.5 !important;
-        margin: 5px 0 !important;
-        max-width: 100% !important;
+        margin-bottom: 8px !important;
       }
-      .hero-btn, .page-hero .btn {
-        margin-top: 20px !important;
-        display: inline-block !important;
-        text-decoration: none !important;
+      .page-hero .subtext {
+        font-size: 0.85rem !important;
+        line-height: 1.4 !important;
+        margin-bottom: 20px !important;
       }
-      
-      /* Brand Grid Fix (Stacks Links) */
       .brand-grid {
         display: flex !important;
         flex-direction: column !important;
-        gap: 15px !important;
-        text-align: center !important;
-        margin-top: 20px !important;
+        gap: 10px !important;
       }
       .brand-card {
         display: block !important;
-        padding: 10px !important;
-        border: 1px solid #d4af37 !important; /* Gold border to match theme */
-        color: #d4af37 !important;
-        text-decoration: none !important;
+        padding: 12px !important;
+        text-align: center !important;
+        border: 1px solid rgba(212,175,55,0.3) !important;
         border-radius: 4px !important;
       }
-      
-      /* General Section Spacing */
       .story, .brands, .contact-section {
         padding: 40px 20px !important;
         text-align: center !important;
-      }
-      .story h2, .brands h2, .contact-section h2 {
-        font-size: 1.8rem !important;
-        margin-bottom: 15px !important;
       }
     }
   </style>
@@ -106,7 +85,7 @@
       <a href="maison-er.html" class="brand-card">Maison Er</a>
       <a href="martha-sanctuary.html" class="brand-card">Martha Sanctuary</a>
       <a href="velmara-home.html" class="brand-card">Velmara Home</a>
-      <a href="velmara-sourcing.html" class="brand-card">Velmara Sourcing</a>
+      <a href="velmara-sourcing.html" class="brand-card">Toya Global Sourcing</a>
     </div>
   </section>
 
@@ -127,5 +106,4 @@
   <script src="script.js"></script>
 </body>
 </html>
-
 
