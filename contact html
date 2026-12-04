@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Ophazade</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  :root { --gold:#d4af37; --bg:#121212; --text:#f0e6d3; }
+  body { margin:0; font-family:'Inter', sans-serif; background:var(--bg); color:var(--text); }
+  .container { max-width:1000px; margin:0 auto; padding:0 1.5rem; }
+  header { padding:2rem 0; text-align:center; border-bottom:1px solid rgba(255,255,255,0.1); }
+  h1, h2, h3 { font-family:'Playfair Display', serif; }
+  header h1 { font-size:2.5rem; color:var(--gold); margin:0; }
+  .contact-section { padding:4rem 0; }
+  .form-container { max-width:600px; margin:0 auto 4rem; background:rgba(255,255,255,0.03); padding:2rem; border-radius:8px; border:1px solid rgba(255,255,255,0.1); }
+  .form-group { margin-bottom:1.5rem; }
+  label { display:block; margin-bottom:0.5rem; font-size:0.85rem; letter-spacing:0.5px; color:rgba(240,230,211,0.7); }
+  input, textarea, select { width:100%; padding:0.8rem; background:rgba(0,0,0,0.3); border:1px solid rgba(255,255,255,0.2); color:var(--text); font-family:'Inter', sans-serif; box-sizing:border-box; }
+  .submit-btn { background:var(--gold); color:#000; border:none; padding:1rem 2rem; font-weight:600; cursor:pointer; width:100%; text-transform:uppercase; letter-spacing:1px; }
+  .whatsapp-card { display:flex; align-items:center; gap:0.8rem; padding:1rem; border:1px solid rgba(37,211,102,0.3); border-radius:6px; color:var(--text); text-decoration:none; background:rgba(37,211,102,0.05); transition:0.3s; }
+  .whatsapp-card:hover { background:rgba(37,211,102,0.15); }
+  .whatsapp-card i { color:#25d366; font-size:1.5rem; }
+  .footer { text-align:center; padding:2rem; border-top:1px solid rgba(255,255,255,0.1); font-size:0.85rem; color:rgba(240,230,211,0.5); }
+  /* Honeypot hiding */
+  .botcheck { display:none !important; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>Ophazade</h1>
+    <p style="color:rgba(240,230,211,0.6); margin-top:0.5rem;">Global Sourcing. Curated Living.</p>
+  </div>
+</header>
+
+<section class="contact-section container">
+  
+  <div class="form-container">
+    <h2 style="color:var(--gold); text-align:center; margin-bottom:2rem;">Send a Message</h2>
+    
+    <!-- Web3Forms Integration (Key Injected) -->
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="7eddd4a1-7866-4614-a6fe-42eafe977533">
+      <input type="hidden" name="redirect" value="https://ophazade.github.io/ophazade/thank-you.html">
+      
+      <!-- Honeypot (Spam Protection) -->
+      <div class="botcheck">
+        <label>Don't fill this out: <input type="checkbox" name="botcheck" tabindex="-1"></label>
+      </div>
+
+      <!-- hCaptcha (Spam Protection) -->
+      <div class="form-group" style="text-align:center;">
+        <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+        <div class="h-captcha" data-sitekey="10000000-ffff-ffff-ffff-000000000001" data-theme="dark"></div>
+      </div>
+
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" name="name" required autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" name="email" required autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label>Which House?</label>
+        <select name="department" style="background:rgba(0,0,0,0.5);">
+          <option value="general">General Inquiry (Ophazade)</option>
+          <option value="blush-atelier">Blush & Luxe Atelier (You)</option>
+          <option value="martha">Martha Sanctuary (Mom)</option>
+          <option value="maison">E&R Global Maison (Sis)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Subject</label>
+        <input type="text" name="subject_line" required>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea name="message" rows="5" required></textarea>
+      </div>
+      
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+  </div>
+
+  <div>
+    <h2 style="text-align:center; margin-bottom:1.5rem;">Message a House Directly</h2>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:1rem; max-width:900px; margin:0 auto;">
+      <a href="https://wa.me/447460380985" class="whatsapp-card">
+        <i class="fab fa-whatsapp"></i><span>Blush & Luxe Atelier</span>
+      </a>
+      <a href="https://wa.me/2348032294241" class="whatsapp-card">
+        <i class="fab fa-whatsapp"></i><span>Martha Sanctuary</span>
+      </a>
+      <a href="https://wa.me/2348035495915" class="whatsapp-card">
+        <i class="fab fa-whatsapp"></i><span>E&R Global Maison</span>
+      </a>
+    </div>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Ophazade. Global Sourcing. Curated Living.</p>
+  </div>
+</footer>
+
+</body>
+</html>
