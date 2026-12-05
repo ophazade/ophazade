@@ -9,14 +9,18 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   
   <style>
-    /* ONLY mobile fixes — desktop stays exactly as your style.css intended */
+    /* Mobile-only fixes (won't touch desktop layout) */
     @media (max-width: 768px) {
       .page-hero {
-        padding: 60px 20px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        padding: 40px 20px !important;
       }
       .page-hero h1 {
-        font-size: 2.2rem !important;
-        margin-bottom: 12px !important;
+        font-size: 2.5rem !important;
+        margin-bottom: 10px !important;
       }
       .page-hero .page-tag {
         font-size: 1rem !important;
@@ -26,18 +30,20 @@
         font-size: 0.85rem !important;
         line-height: 1.4 !important;
         margin-bottom: 20px !important;
+        max-width: 90% !important;
       }
-      .brand-grid {
+      .shop-grid {
         display: flex !important;
         flex-direction: column !important;
-        gap: 10px !important;
+        gap: 15px !important;
       }
-      .brand-card {
+      .shop-card {
         display: block !important;
-        padding: 12px !important;
+        padding: 15px !important;
         text-align: center !important;
         border: 1px solid rgba(212,175,55,0.3) !important;
         border-radius: 4px !important;
+        background: rgba(255,255,255,0.02) !important;
       }
       .story, .brands, .contact-section {
         padding: 40px 20px !important;
@@ -60,7 +66,7 @@
     <div class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">≡</div>
   </nav>
 
-  <!-- Hero Section -->
+  <!-- Hero Section (Matches your CSS exactly) -->
   <section class="page-hero">
     <h1>OPHAZADE</h1>
     <p class="page-tag">Divine Motion. Earthly Joy.</p>
@@ -75,17 +81,17 @@
     Ophazade merges relentless global sourcing with pure love, carrying the legacy forward.</p>
   </section>
 
-  <!-- Brands Section -->
+  <!-- Brands Section (Uses YOUR real .shop-grid & .shop-card classes) -->
   <section id="brands" class="brands">
     <h2>Our Brands</h2>
     <p class="brand-intro">Discover the houses under the Ophazade umbrella.</p>
     
-    <div class="brand-grid">
-      <a href="blush-luxe-atelier.html" class="brand-card">Blush Luxe Atelier</a>
-      <a href="maison-er.html" class="brand-card">Maison Er</a>
-      <a href="martha-sanctuary.html" class="brand-card">Martha Sanctuary</a>
-      <a href="velmara-home.html" class="brand-card">Velmara Home</a>
-      <a href="velmara-sourcing.html" class="brand-card">Velmara Sourcing</a>
+    <div class="shop-grid">
+      <a href="blush-luxe-atelier.html" class="shop-card">Blush Luxe Atelier</a>
+      <a href="maison-er.html" class="shop-card">Maison Er</a>
+      <a href="martha-sanctuary.html" class="shop-card">Martha Sanctuary</a>
+      <a href="velmara-home.html" class="shop-card">Velmara Home</a>
+      <a href="velmara-sourcing.html" class="shop-card">Velmara Sourcing</a>
     </div>
   </section>
 
