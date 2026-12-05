@@ -9,33 +9,18 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   
   <style>
-    /* Mobile-only fixes (won't touch desktop layout) */
+    /* ONLY fixes mobile stacking. Leaves your desktop CSS 100% alone. */
     @media (max-width: 768px) {
-      .page-hero {
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        text-align: center !important;
-        padding: 40px 20px !important;
-      }
-      .page-hero h1 {
-        font-size: 2.5rem !important;
-        margin-bottom: 10px !important;
-      }
-      .page-hero .page-tag {
-        font-size: 1rem !important;
-        margin-bottom: 8px !important;
-      }
-      .page-hero .subtext {
-        font-size: 0.85rem !important;
-        line-height: 1.4 !important;
-        margin-bottom: 20px !important;
-        max-width: 90% !important;
-      }
+      .page-hero h1 { font-size: 2.5rem !important; }
+      .page-hero .page-tag { font-size: 1rem !important; margin: 10px 0 !important; }
+      .page-hero .subtext { font-size: 0.85rem !important; margin-bottom: 20px !important; padding: 0 10px; }
+      
+      .story, .brands, .contact-section { text-align: center !important; padding: 40px 20px !important; }
+      
       .shop-grid {
         display: flex !important;
         flex-direction: column !important;
-        gap: 15px !important;
+        gap: 12px !important;
       }
       .shop-card {
         display: block !important;
@@ -44,10 +29,6 @@
         border: 1px solid rgba(212,175,55,0.3) !important;
         border-radius: 4px !important;
         background: rgba(255,255,255,0.02) !important;
-      }
-      .story, .brands, .contact-section {
-        padding: 40px 20px !important;
-        text-align: center !important;
       }
     }
   </style>
@@ -66,7 +47,7 @@
     <div class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">≡</div>
   </nav>
 
-  <!-- Hero Section (Matches your CSS exactly) -->
+  <!-- Hero Section -->
   <section class="page-hero">
     <h1>OPHAZADE</h1>
     <p class="page-tag">Divine Motion. Earthly Joy.</p>
@@ -81,7 +62,7 @@
     Ophazade merges relentless global sourcing with pure love, carrying the legacy forward.</p>
   </section>
 
-  <!-- Brands Section (Uses YOUR real .shop-grid & .shop-card classes) -->
+  <!-- Brands Section (Using YOUR exact .shop-grid & .shop-card classes) -->
   <section id="brands" class="brands">
     <h2>Our Brands</h2>
     <p class="brand-intro">Discover the houses under the Ophazade umbrella.</p>
@@ -112,4 +93,6 @@
   <script src="script.js"></script>
 </body>
 </html>
+
+
 
