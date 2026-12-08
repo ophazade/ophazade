@@ -9,26 +9,53 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   
   <style>
-    /* ONLY fixes mobile stacking. Leaves your desktop CSS 100% alone. */
+    /* Desktop Fixes (Taming your existing CSS) */
+    .story {
+      text-align: center !important;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 60px 20px !important;
+    }
+    .brands {
+      text-align: center !important;
+      padding: 60px 20px !important;
+    }
+    .brand-intro {
+      margin-bottom: 40px;
+    }
+    /* Force a clean grid for the 5 brands (3 on top, 2 centered below) */
+    .shop-grid {
+      display: grid !important;
+      grid-template-columns: repeat(3, 1fr) !important;
+      gap: 20px !important;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .shop-card {
+      display: block !important;
+      padding: 18px 15px !important;
+      text-align: center !important;
+      border: 1px solid rgba(212,175,55,0.3) !important;
+      border-radius: 4px !important;
+      background: rgba(255,255,255,0.02) !important;
+      transition: all 0.3s ease;
+    }
+    .shop-card:hover {
+      background: rgba(212,175,55,0.1) !important;
+      border-color: #D4AF37 !important;
+    }
+
+    /* Mobile Stack (Preserving the fix) */
     @media (max-width: 768px) {
       .page-hero h1 { font-size: 2.5rem !important; }
-      .page-hero .page-tag { font-size: 1rem !important; margin: 10px 0 !important; }
+      .page-hero .page-tag { font-size: 1rem !important; margin-bottom: 8px !important; }
       .page-hero .subtext { font-size: 0.85rem !important; margin-bottom: 20px !important; padding: 0 10px; }
-      
-      .story, .brands, .contact-section { text-align: center !important; padding: 40px 20px !important; }
-      
+      .story, .brands { padding: 40px 20px !important; }
       .shop-grid {
         display: flex !important;
         flex-direction: column !important;
         gap: 12px !important;
-      }
-      .shop-card {
-        display: block !important;
-        padding: 15px !important;
-        text-align: center !important;
-        border: 1px solid rgba(212,175,55,0.3) !important;
-        border-radius: 4px !important;
-        background: rgba(255,255,255,0.02) !important;
+        max-width: 100% !important;
       }
     }
   </style>
@@ -47,7 +74,7 @@
     <div class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">≡</div>
   </nav>
 
-  <!-- Hero Section -->
+  <!-- Hero Section (Perfect as is) -->
   <section class="page-hero">
     <h1>OPHAZADE</h1>
     <p class="page-tag">Divine Motion. Earthly Joy.</p>
@@ -55,14 +82,14 @@
     <a href="#brands" class="hero-btn">EXPLORE THE BRANDS</a>
   </section>
 
-  <!-- Story Section -->
+  <!-- Story Section (Now Centered) -->
   <section id="story" class="story">
     <h2>Rooted in Legacy. Moving Like Heaven.</h2>
     <p>Born from the Ophanim — ancient symbols of seamless divine motion and heavenly logistics.<br>
     Ophazade merges relentless global sourcing with pure love, carrying the legacy forward.</p>
   </section>
 
-  <!-- Brands Section (Using YOUR exact .shop-grid & .shop-card classes) -->
+  <!-- Brands Section (Now Clean Grid: 3 top, 2 bottom) -->
   <section id="brands" class="brands">
     <h2>Our Brands</h2>
     <p class="brand-intro">Discover the houses under the Ophazade umbrella.</p>
@@ -77,14 +104,14 @@
   </section>
 
   <!-- Contact Section -->
-  <section id="contact" class="contact-section">
+  <section id="contact" class="contact-section" style="text-align:center; padding: 60px 20px;">
     <h2>Get in Touch</h2>
     <p>For inquiries, orders, and partnerships.</p>
     <a href="contact.html" class="hero-btn" style="display:inline-block; margin-top:1rem; text-decoration:none;">CONTACT US</a>
   </section>
 
   <!-- Footer -->
-  <footer class="footer">
+  <footer class="footer" style="text-align:center; padding: 40px 20px;">
     <div class="footer-logo">OPHAZADE</div>
     <p class="footer-text">Divine Motion. Earthly Joy.</p>
     <p class="footer-credit">© Ophazade. All rights reserved.</p>
@@ -93,6 +120,4 @@
   <script src="script.js"></script>
 </body>
 </html>
-
-
 
